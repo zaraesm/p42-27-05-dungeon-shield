@@ -164,9 +164,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Ловушка | | |
-| 2. Щит | | |
-| 3. Броня защищает | | |
+| 1. Ловушка | GameMap.cs, Levels.cs, Actions.cs|TrapTile, IsTrap, ^ в MapRows, урон -3 HP в Move |
+| 2. Щит |Item.cs, Catalog.cs, Levels.cs, Player.cs, Actions.cs, Renderer.cs |Item.Armor, Catalog.Shield, товар № 3, Armor/Defense/EquipArmor, ветка Armor в UseItem, Броня в Status |
+| 3. Броня защищает |Combat.cs | player.Defense в MonsterAttacks|
 
 ## Как выполнить
 

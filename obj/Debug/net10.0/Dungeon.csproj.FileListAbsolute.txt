@@ -1,0 +1,15 @@
+/workspaces/p42-27-05-dungeon-shield/bin/Debug/net10.0/Dungeon
+/workspaces/p42-27-05-dungeon-shield/bin/Debug/net10.0/Dungeon.deps.json
+/workspaces/p42-27-05-dungeon-shield/bin/Debug/net10.0/Dungeon.runtimeconfig.json
+/workspaces/p42-27-05-dungeon-shield/bin/Debug/net10.0/Dungeon.dll
+/workspaces/p42-27-05-dungeon-shield/bin/Debug/net10.0/Dungeon.pdb
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.AssemblyInfoInputs.cache
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.AssemblyInfo.cs
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.csproj.CoreCompileInputs.cache
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.sourcelink.json
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.dll
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/refint/Dungeon.dll
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.pdb
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/Dungeon.genruntimeconfig.cache
+/workspaces/p42-27-05-dungeon-shield/obj/Debug/net10.0/ref/Dungeon.dll
