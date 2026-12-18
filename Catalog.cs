@@ -35,4 +35,9 @@ public static class Catalog
     {
         return new Monster("Скелет", 's', 12, 4, 2, 10, x, y);
     }
+
+    public static Item Shield()
+    {
+        return new Item("Щит", Item.Armor, 2, 10);
+    }
 }

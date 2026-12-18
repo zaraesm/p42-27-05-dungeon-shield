@@ -79,6 +79,16 @@ public static class Actions
             return "Вы выпили: " + item.Name + ". Здоровье: " + player.Health + ".";
         }
 
+        if (item.Kind == Item.Armor)
+        {
+            Item old = player.Armor;
+            player.Bag.RemoveAt(index);
+            player.EquipArmor(item);
+            if (old != null)
+                player.Bag.Add(old);
+            return "Вы надели: " + item.Name + ". Броня: " + player.Defense + ".";
+        }
+
         if (item.Kind == Item.Weapon)
         {
             Item old = player.Weapon;

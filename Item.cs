@@ -6,6 +6,7 @@ public class Item
     public const string Potion = "зелье";
     public const string Weapon = "оружие";
     public const string Key = "ключ";
+    public const string Armor = "броня";
 
     public string Name { get; }
     public string Kind { get; }     // один из видов выше

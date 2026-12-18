@@ -11,6 +11,7 @@ public class Player
     public int Gold { get; private set; }
     public Item Weapon { get; private set; }    // оружие в руках; null — оружия нет
     public Inventory Bag { get; }               // сумка с предметами
+    public Item Armor { get; private set; }     // щит/броня на игроке; null — брони нет
 
     public Player(int x, int y)
     {
@@ -75,5 +76,22 @@ public class Player
     public void Equip(Item weapon)
     {
         Weapon = weapon;
+    }
+
+    // Броня игрока: сила надетого щита, без щита 0.
+    public int Defense
+    {
+        get
+        {
+            if (Armor == null)
+                return 0;
+            return Armor.Power;
+        }
+    }
+
+    // Надевает броню/щит (оружие в руках не меняет).
+    public void EquipArmor(Item armor)
+    {
+        Armor = armor;
     }
 }
