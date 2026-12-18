@@ -32,7 +32,7 @@ public static class Combat
     // Монстр бьёт игрока. Брони у игрока нет. Возвращает сообщение для игрока.
     public static string MonsterAttacks(Monster monster, Player player)
     {
-        int damage = Damage(monster.Attack, 0);
+        int damage = Damage(monster.Attack, player.Defense);
         player.TakeDamage(damage);
         return monster.Name + " бьёт вас (-" + damage + ").";
     }
