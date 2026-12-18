@@ -1,0 +1,5 @@
+/workspaces/p42-27-05-dungeon-shield/bin/Release/net10.0/publish/Dungeon
+/workspaces/p42-27-05-dungeon-shield/bin/Release/net10.0/publish/Dungeon.dll
+/workspaces/p42-27-05-dungeon-shield/bin/Release/net10.0/publish/Dungeon.deps.json
+/workspaces/p42-27-05-dungeon-shield/bin/Release/net10.0/publish/Dungeon.runtimeconfig.json
+/workspaces/p42-27-05-dungeon-shield/bin/Release/net10.0/publish/Dungeon.pdb

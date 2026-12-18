@@ -29,6 +29,12 @@ public static class Actions
         player.MoveTo(newX, newY);
         string message = "Вы перешли на клетку (" + newX + ", " + newY + ").";
 
+        if (game.Map.IsTrap(newX, newY))
+        {
+            player.TakeDamage(3);
+            message += " Ловушка! -3 HP.";
+        }
+
         FloorItem loot = game.FindLootAt(newX, newY);
         if (loot != null)
             message += " " + PickUp(player, loot);
